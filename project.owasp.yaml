@@ -1,0 +1,23 @@
+audience:
+  - builder
+leaders:
+  - name: Henry Hon
+    email: henry.hon@owasp.org
+level: 2
+license:
+  - Apache-2.0
+name: OWASP VISTO (Vulnerability Intelligence & Security Testing Orchestrator)
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-visto
+    url: https://github.com/OWASP/www-project-visto
+    description: OWASP - VISTO (Vulnerability Intelligence & Security Testing Orchestrator)
+  - name: VISTO
+    url: https://github.com/redblueteam/VISTO
+    description: VISTO - Vulnerability Intelligence & Security Testing Orchestrator
+tags:
+  - deployment-tag
+  - custom-tag-1
+  - custom-tag-2
+type: code
+website: https://owasp.org/www-project-visto
